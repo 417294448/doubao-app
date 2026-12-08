@@ -42,10 +42,10 @@
   </g>
   <g class="chip f" style="animation-delay:3s">
     <rect x="316" y="186" width="132" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.1" stroke="#A5B4FC" stroke-opacity="0.4"/>
-    <text x="382" y="206" font-size="14" fill="#E0E7FF" text-anchor="middle">📕 小红书灵感</text>
+    <text x="382" y="206" font-size="14" fill="#E0E7FF" text-anchor="middle">🎨 四种风格</text>
   </g>
   <g class="chip f" style="animation-delay:3.4s">
     <rect x="460" y="186" width="124" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.1" stroke="#A5B4FC" stroke-opacity="0.4"/>
-    <text x="522" y="206" font-size="14" fill="#E0E7FF" text-anchor="middle">🧩 JSON 输出</text>
+    <text x="522" y="206" font-size="14" fill="#E0E7FF" text-anchor="middle">⚡ 即改即用</text>
   </g>
 </svg>
