@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="划词翻译四种风格">
+  <style>
+    .f{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+    .card{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop 9s ease infinite}
+    .bar{transform-box:fill-box;transform-origin:left center;animation:grow 9s ease infinite}
+    @keyframes pop{0%{opacity:0;transform:translateY(12px) scale(.94)}7%{opacity:1;transform:translateY(0) scale(1)}90%{opacity:1;transform:translateY(0) scale(1)}97%,100%{opacity:0;transform:translateY(0) scale(1)}}
+    @keyframes grow{0%{opacity:0;transform:scaleX(0)}5%{opacity:1;transform:scaleX(1)}90%{opacity:1;transform:scaleX(1)}97%,100%{opacity:0;transform:scaleX(1)}}
+  </style>
+
+  <rect width="900" height="260" rx="16" fill="#F8FAFC"/>
+  <rect x="0.5" y="0.5" width="899" height="259" rx="16" fill="none" stroke="#E2E8F0"/>
+
+  <!-- V1 分区详尽 -->
+  <g class="card f" style="animation-delay:.2s">
+    <rect x="24" y="24" width="201" height="212" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="40" y="40" width="46" height="24" rx="12" fill="#6366F1"/>
+    <text x="63" y="57" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">V1</text>
+    <text x="40" y="88" font-size="17" font-weight="700" fill="#1E293B">分区详尽</text>
+    <rect class="bar" x="40" y="102" width="120" height="7" rx="3.5" fill="#E2E8F0" style="animation-delay:.6s"/>
+    <line x1="40" y1="117" x2="209" y2="117" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4"/>
+    <rect class="bar" x="40" y="125" width="150" height="7" rx="3.5" fill="#E2E8F0" style="animation-delay:.75s"/>
+    <line x1="40" y1="140" x2="209" y2="140" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4"/>
+    <rect class="bar" x="40" y="148" width="100" height="7" rx="3.5" fill="#E2E8F0" style="animation-delay:.9s"/>
+    <text x="40" y="180" font-size="12" fill="#64748B">分隔线 + 标题分区</text>
+    <text x="40" y="200" font-size="12" fill="#64748B">模块齐全 · 含短语</text>
+    <rect class="bar" x="40" y="216" width="40" height="4" rx="2" fill="#6366F1" style="animation-delay:1.05s"/>
+  </g>
+
+  <!-- V2 极简 -->
+  <g class="card f" style="animation-delay:.7s">
+    <rect x="241" y="24" width="201" height="212" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="257" y="40" width="46" height="24" rx="12" fill="#0EA5E9"/>
+    <text x="280" y="57" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">V2</text>
+    <text x="257" y="88" font-size="17" font-weight="700" fill="#1E293B">极简</text>
+    <rect class="bar" x="257" y="102" width="140" height="7" rx="3.5" fill="#E2E8F0" style="animation-delay:1.1s"/>
+    <rect class="bar" x="257" y="114" width="110" height="7" rx="3.5" fill="#E2E8F0" style="animation-delay:1.2s"/>
+    <rect class="bar" x="257" y="126" width="150" height="7" rx="3.5" fill="#E2E8F0" style="animation-delay:1.3s"/>
+    <rect class="bar" x="257" y="138" width="90" height="7" rx="3.5" fill="#E2E8F0" style="animation-delay:1.4s"/>
+    <text x="257" y="180" font-size="12" fill="#64748B">扁平无分区</text>
+    <text x="257" y="200" font-size="12" fill="#64748B">仅音标/词性/例句/标签</text>
+    <rect class="bar" x="257" y="216" width="40" height="4" rx="2" fill="#0EA5E9" style="animation-delay:1.5s"/>
+  </g>
+
+  <!-- V3 符号化 -->
+  <g class="card f" style="animation-delay:1.2s">
+    <rect x="458" y="24" width="201" height="212" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="474" y="40" width="46" height="24" rx="12" fill="#F59E0B"/>
+    <text x="497" y="57" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">V3</text>
+    <text x="474" y="88" font-size="17" font-weight="700" fill="#1E293B">符号化</text>
+    <circle cx="478" cy="105.5" r="4" fill="#F59E0B"/>
+    <rect class="bar" x="490" y="102" width="110" height="7" rx="3.5" fill="#E2E8F0" style="animation-delay:1.6s"/>
+    <circle cx="478" cy="121.5" r="4" fill="#F59E0B"/>
+    <rect class="bar" x="490" y="118" width="130" height="7" rx="3.5" fill="#E2E8F0" style="animation-delay:1.7s"/>
+    <circle cx="478" cy="137.5" r="4" fill="#F59E0B"/>
+    <rect class="bar" x="490" y="134" width="90" height="7" rx="3.5" fill="#E2E8F0" style="animation-delay:1.8s"/>
+    <text x="474" y="180" font-size="12" fill="#64748B">☎ ✔️ ⭐️ 符号前缀</text>
+    <text x="474" y="200" font-size="12" fill="#64748B">条目紧凑</text>
+    <rect class="bar" x="474" y="216" width="40" height="4" rx="2" fill="#F59E0B" style="animation-delay:1.9s"/>
+  </g>
+
+  <!-- V4 规则映射 -->
+  <g class="card f" style="animation-delay:1.7s">
+    <rect x="675" y="24" width="201" height="212" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="691" y="40" width="46" height="24" rx="12" fill="#10B981"/>
+    <text x="714" y="57" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">V4</text>
+    <text x="691" y="88" font-size="17" font-weight="700" fill="#1E293B">规则映射</text>
+    <rect class="bar" x="691" y="102" width="34" height="9" rx="4.5" fill="#10B981" fill-opacity="0.3" style="animation-delay:2.1s"/>
+    <rect class="bar" x="691" y="116" width="34" height="9" rx="4.5" fill="#10B981" fill-opacity="0.3" style="animation-delay:2.2s"/>
+    <rect class="bar" x="691" y="130" width="34" height="9" rx="4.5" fill="#10B981" fill-opacity="0.3" style="animation-delay:2.3s"/>
+    <rect class="bar" x="691" y="144" width="34" height="9" rx="4.5" fill="#10B981" fill-opacity="0.3" style="animation-delay:2.4s"/>
+    <path d="M733 124 L745 129.5 L733 135 Z" fill="#10B981"/>
+    <rect x="753" y="102" width="107" height="51" rx="6" fill="#F1F5F9"/>
+    <rect class="bar" x="763" y="114" width="70" height="7" rx="3.5" fill="#CBD5E1" style="animation-delay:2.5s"/>
+    <rect class="bar" x="763" y="130" width="86" height="7" rx="3.5" fill="#CBD5E1" style="animation-delay:2.6s"/>
+    <text x="691" y="180" font-size="12" fill="#64748B">规则 → 方案（1)–(4)</text>
+    <text x="691" y="200" font-size="12" fill="#64748B">分隔线分区 · 着色强调</text>
+    <rect class="bar" x="691" y="216" width="40" height="4" rx="2" fill="#10B981" style="animation-delay:2.7s"/>
+  </g>
+</svg>
